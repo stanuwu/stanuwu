@@ -7,7 +7,6 @@
 - Any Lang
 
 ## Current Projects:
-- [Project Sunrise](https://projectsunrise.dev)
 - [WorldsWorks](https://worlds.works)
 - [Throwing Games](https://throwing.games) (soon)
 - Super Secret Stuff
